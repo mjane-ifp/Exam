@@ -1,2 +1,0 @@
-# Exam
-Examen Miquela Jané
